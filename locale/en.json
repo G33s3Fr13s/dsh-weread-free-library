@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "WeRead free library ranking",
+    "description": "Adds a DSH skill that fetches the current WeRead free library through the official app API and ranks all books by their coin price, with ratings and sortable HTML/CSV/JSON/Markdown output. Requires the user's own WeRead login state.",
+    "detail": "docs/DETAIL.md"
+  }
+}

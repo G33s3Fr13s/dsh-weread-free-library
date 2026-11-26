@@ -1,0 +1,6 @@
+out/
+log/
+node_modules/
+*.log
+credentials*.json
+.DS_Store

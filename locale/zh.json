@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "微信读书免费图书馆排行",
+    "description": "为 DSH 增加一项技能：调用微信读书官方接口抓取当期免费图书馆全部书目，按书币标价降序生成可排序榜单（HTML/CSV/JSON/Markdown），含评分口碑。需要用户提供自己的微信读书登录态。",
+    "detail": "docs/DETAIL.md"
+  }
+}

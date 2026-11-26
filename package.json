@@ -1,0 +1,32 @@
+{
+  "name": "dsh-weread-free-library",
+  "version": "1.0.0",
+  "description": "微信读书「免费图书馆」每周书币价格排行：官方接口抓取 + 可排序榜单，以 DSH 技能形式分发。",
+  "type": "module",
+  "license": "MIT",
+  "keywords": ["dsh", "dsh-plugin", "weread", "微信读书", "skill"],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/G33s3Fr13s/dsh-weread-free-library.git"
+  },
+  "exports": {
+    ".": "./index.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "cordis.patch.yml",
+    "lib",
+    "skills",
+    "locale/*.json",
+    "docs",
+    "icon.svg",
+    "README.md",
+    "README.en.md",
+    "LICENSE"
+  ],
+  "dsh": {
+    "bundle": { "patch": "./cordis.patch.yml" }
+  }
+}
