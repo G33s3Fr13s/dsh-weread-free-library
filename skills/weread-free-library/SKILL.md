@@ -27,13 +27,15 @@ description: 微信读书「免费图书馆」当期书目 + 书币价格 + 评�
 
 ## 主流程
 
-脚本路径相对本技能包根目录（`$SKILL_DIR`）。
+脚本在**插件包根目录**的 `scripts/` 下。本技能目录是 `<插件包>/skills/weread-free-library`，所以从本技能目录出发脚本在 `../../scripts/`。用技能加载结果给出的 resourceBase（本技能目录）定位：
 
 ```powershell
-cd $SKILL_DIR
+cd $SKILL_DIR\..\..            # 回到插件包根目录
 node scripts/fetch.mjs            # 抓 120 本 + 逐本补评分，约 40 秒
 node scripts/fetch.mjs --no-ratings   # 只抓书单和价格，几秒（评分全为空）
 ```
+
+> 若 `$SKILL_DIR\..\..` 下没有 `scripts\fetch.mjs`，说明插件是从市场按 npm 包名安装的：此时到 `~/.dsh/profiles/<profile>/node_modules/dsh-weread-free-library/` 下运行同样的命令。
 
 输出写到 `out/`：
 - `free-library-YYYY-MM-DD.html` / `.csv` / `.json` / `.md`
